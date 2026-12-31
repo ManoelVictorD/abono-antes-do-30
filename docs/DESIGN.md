@@ -1,0 +1,3 @@
+# Design - Abono Antes do 30
+
+Identidade propria: calendario de dezembro em papel pautado, carimbo do dia 30. Paleta #f7f3e8, #146c43, #e0a100; tipografia Georgia, 'Times New Roman', serif nos titulos e Verdana, Geneva, sans-serif no texto; layout padrao, raio 1rem. Nunca paleta da consultoria, nunca molde generico: a assinatura visual nasce do objeto do dominio (Calendario de dezembro com o dia 30 circulado e os numeros do abono parado). Estados completos: vazio, erro, carregando, sucesso e salvo. Alvos de toque de pelo menos 44 px, foco visivel, contraste conferido no gate visual, responsivo de 320 a 1920 px.
