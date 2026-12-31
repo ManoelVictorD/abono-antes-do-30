@@ -1,7 +1,7 @@
 {
   "description": "Conferencia guiada e 100% local do abono salarial 2026: os quatro requisitos oficiais, estimativa do valor pelos meses trabalhados em 2024, banco pagador por PIS ou Pasep e o passo a passo so nos canais oficiais, sem pedir CPF nem senha.",
   "devDependencies": {
-    "@stryker-mutator/core": "^10.1.1",
+    "@stryker-mutator/core": "^10.2.0",
     "@stryker-mutator/vitest-runner": "^10.1.1",
     "@vitest/coverage-v8": "^5.1.2",
     "axe-core": "^4.14.1",
