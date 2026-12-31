@@ -4,7 +4,7 @@ import { OPCOES, CAMPOS_TEXTO } from './dados.js';
 const MAX_TEXTO = 4000;
 export function textoSeguro(valor, max = MAX_TEXTO) {
   if (typeof valor !== 'string') return '';
-  return valor.replace(/[\u0000-\u001f\u007f]/g, '').trim().slice(0, max);
+  return valor.replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g, '').trim().slice(0, max);
 }
 export function normalizarEntrada(bruto) {
   if (!bruto || typeof bruto !== 'object' || Array.isArray(bruto)) return null;
