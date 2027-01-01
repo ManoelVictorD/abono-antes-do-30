@@ -6,3 +6,28 @@
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);padding-bottom:env(safe-area-inset-bottom)}
 }
+
+/* Cores forcadas do Windows (ESP-16): o carimbo do dia 30 e os sinais
+   dos quatro requisitos nao podem depender so do verde e do ambar do
+   papel pautado; estado vira borda e texto do sistema. */
+@media (forced-colors: active) {
+  body, .painel, .veredito-cartao, .metrica, .sinal, .opcao {
+    background: Canvas;
+    color: CanvasText;
+    border-color: CanvasText;
+    box-shadow: none;
+  }
+  .sinal { border-left: thick solid CanvasText; }
+  .sinal-grave { border-left-style: double; border-left-width: thick; }
+  .sinal-ok { border-left-style: solid; }
+  .metrica-valor, .veredito-titulo, .kicker, .veredito-kicker { color: CanvasText; }
+  .botao-principal, .botao-secundario {
+    background: ButtonFace;
+    color: ButtonText;
+    border: 2px solid ButtonText;
+    forced-color-adjust: none;
+  }
+  a { color: LinkText; }
+  :focus-visible { outline: 3px solid Highlight; outline-offset: 3px; }
+  .opcao:has(input:checked) { outline: 3px solid Highlight; outline-offset: 2px; }
+}
